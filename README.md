@@ -51,11 +51,12 @@ Uso agentes de IA, principalmente o Claude Code, como par de programação. Eu d
 <!--START_SECTION:waka-->
 
 ```rust
-From: 24 December 2026 - To: 31 December 2026
+From: 25 December 2026 - To: 01 January 2027
 
-Total Time: 1 hr 41 mins
+Total Time: 2 hrs 20 mins
 
-Other   1 hr 41 mins          █████████████████████████   100.00 %
+Other        1 hr 41 mins          ██████████████████░░░░░░░   71.98 %
+PowerShell   39 mins               ███████░░░░░░░░░░░░░░░░░░   28.02 %
 ```
 
 <!--END_SECTION:waka-->
